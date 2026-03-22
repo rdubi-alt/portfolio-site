@@ -245,7 +245,8 @@ main {
 .btn-color-2 {
   border: 3px solid #284cff;
   background-color: transparent;
-  background-image: url("https://cdn.glitch.global/6570d40d-62bc-4db6-9bf5-28b8e56fda48/buttonfill.png?v=1700359910320");
+  background-image: url("https://web.archive.org/web/20160312084140im_/http://splatoon.nintendo.com/assets/img/nav-bg-fill-blue.png?1443460871");
+  /*If background stops working, check link; asset is also downloaded as nav-bg-fill-blue*/
   background-repeat: repeat-x;
   background-position: 0 -100%;
   transition: 1.2s ease;
@@ -296,30 +297,6 @@ main {
   text-align: center;
   align-self: center;
 }
-
-/* skills 
-
-.skill {
-  width: 100%;
-  margin: 10px 0;
-}
-
-.skill h3 {
-  width: 15rem;
-}
-
-.skill-bar {
-  width: 100%;
-  background-color: #dddddd;
-}
-
-.skill-level {
-  line-height: 20px;
-  background-color: #164a4a;
-  text-align: right;
-  padding-right: 10px;
-  color: white;
-}*/
 
 .article-container {
   display: flex;
@@ -373,7 +350,7 @@ height: 90%;
 
 .project-btn {
   color: black;
-  border-color: rgb(163, 163, 163);
+ /*border-color: rgb(163, 163, 163);*/
   margin-top: 1rem;
 }
 
